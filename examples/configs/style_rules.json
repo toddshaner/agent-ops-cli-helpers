@@ -1,0 +1,14 @@
+{
+  "modes": {
+    "cold-outreach": {
+      "max_words": 500,
+      "allow_em_dash": false,
+      "banned_terms": ["synergy", "leverage", "game-changing"]
+    },
+    "internal": {
+      "max_words": 2000,
+      "allow_em_dash": false,
+      "banned_terms": ["game-changing"]
+    }
+  }
+}

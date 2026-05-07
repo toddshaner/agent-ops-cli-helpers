@@ -1,0 +1,22 @@
+{
+  "allowed_root_entries": [
+    "README.md",
+    "operating-map.md",
+    "docs",
+    "records",
+    "templates",
+    "style"
+  ],
+  "required_root_entries": [
+    "README.md",
+    "operating-map.md",
+    "docs",
+    "records",
+    "templates",
+    "style"
+  ],
+  "exclude_root_entries": [
+    ".git",
+    "__pycache__"
+  ]
+}

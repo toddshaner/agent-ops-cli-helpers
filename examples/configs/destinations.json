@@ -1,0 +1,24 @@
+{
+  "destinations": [
+    {
+      "id": "operating_map",
+      "bucket": "active",
+      "paths": ["operating-map.md"]
+    },
+    {
+      "id": "system_docs",
+      "bucket": "active",
+      "globs": ["docs/*.md"]
+    },
+    {
+      "id": "templates",
+      "bucket": "reference",
+      "globs": ["templates/**/*.md"]
+    },
+    {
+      "id": "style",
+      "bucket": "active",
+      "globs": ["style/*.md"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "kanban_status_tokens",
+      "type": "status_tokens",
+      "path": "docs/kanban.md",
+      "line_pattern": "^- \\[[ xX]\\] \\*\\*(?P<title>.*?)\\*\\* - (?P<status>[a-z-]+)",
+      "token_group": "status",
+      "valid_tokens": ["ready", "waiting", "done", "research", "parked"]
+    },
+    {
+      "id": "registered_doc_count",
+      "type": "expected_count",
+      "path": "operating-map.md",
+      "stated_pattern": "Registered documents: (?P<count>\\d+)",
+      "count_group": "count",
+      "actual": {
+        "type": "line_matches",
+        "path": "docs/system.md",
+        "pattern": "^## "
+      }
+    },
+    {
+      "id": "system_doc_recent",
+      "type": "recent_date",
+      "path": "docs/system.md",
+      "pattern": "Last updated: (?P<date>\\d{4}-\\d{2}-\\d{2})",
+      "date_group": "date",
+      "max_age_days": 3650
+    }
+  ]
+}
